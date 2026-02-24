@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Main Wrapper */
+*{
+  @apply box-border;
+  @apply padding 15;
+}
+.main-content {
+  @apply flex-1 p-6 bg-gray-100 min-h-screen;
+  @apply transition-colors duration-300;
+ 
+}
+
+/* Page Title */
+.page-title {
+  @apply text-3xl font-bold text-gray-800 mb-6;
+}
+
+/* Stats Grid */
+.stats-container {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8;
+}
+
+/* Card */
+.stat-card {
+  @apply bg-white p-5 rounded-2xl shadow-md hover:shadow-xl transition duration-300;
+}
+
+/* Section */
+.section {
+  @apply bg-white rounded-2xl shadow-md p-6 mb-8;
+}
+
+/* Table */
+.table-wrapper {
+  @apply overflow-x-auto;
+}
+
+.table-header {
+  @apply bg-gray-100 text-gray-600 text-sm uppercase;
+}
+
+.table-row {
+  @apply border-b hover:bg-gray-50 transition;
+}
+
+/* Buttons */
+.action-btn-blue {
+  @apply bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg shadow transition;
+}
+
+.action-btn-green {
+  @apply bg-green-600 hover:bg-green-700 text-white px-5 py-2 rounded-lg shadow transition;
+}
+
+.action-btn-purple {
+  @apply bg-purple-600 hover:bg-purple-700 text-white px-5 py-2 rounded-lg shadow transition;
+}
